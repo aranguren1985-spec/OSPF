@@ -19,6 +19,7 @@ Through these labs, you will learn how to design, configure, and troubleshoot en
 ## How to Use This Repository
 
 1. Clone or download this repository to your local machine.
-2. Launch **Huawei eNSP** (along with VirtualBox/WinPcap/Wireshark dependencies).
-3. Open the desired `.topo` file from the corresponding lab folder.
-4. Start all network devices and review the configuration files or verify routing tables (`display ospf peer`, `display ospf lsdb`, `display ip routing-table`).
+2. Launch **Huawei eNSP** on line version.
+3. Open the desired `.zip` file from the corresponding lab folder.
+4. Import the files to eNSP enviroment.
+5. Start all network devices and review the configuration files or verify routing tables (`display ospf peer`, `display ospf lsdb`, `display ip routing-table`).
